@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — YummyJury</title>
+  <style>
+    :root {
+      --ink: #1a1a1a;
+      --muted: #555;
+      --accent: #ff9f1c;
+      --rule: #e6e6e6;
+      --bg: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+      font-size: 17px;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px 96px;
+    }
+    h1 {
+      font-size: 2rem;
+      line-height: 1.2;
+      margin: 0 0 8px;
+    }
+    .updated {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin: 0 0 28px;
+    }
+    h2 {
+      font-size: 1.25rem;
+      margin: 44px 0 12px;
+      padding-top: 20px;
+      border-top: 1px solid var(--rule);
+    }
+    p { margin: 0 0 16px; }
+    ul {
+      margin: 0 0 16px;
+      padding-left: 22px;
+    }
+    li { margin: 0 0 10px; }
+    a {
+      color: #b45f00;
+      text-decoration: underline;
+      word-break: break-word;
+    }
+    .accent-bar {
+      height: 4px;
+      width: 64px;
+      background: var(--accent);
+      border-radius: 2px;
+      margin: 0 0 28px;
+    }
+    .intro { color: var(--ink); }
+    strong { font-weight: 600; }
+    footer {
+      margin-top: 48px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: July 2, 2026</p>
+    <div class="accent-bar"></div>
+
+    <p class="intro">YummyJury is an app that allows you and your group to easily vote on where to eat. This privacy policy explains what data we collect, why we collect it, how we store it, and what your rights are.</p>
+    <p class="intro">If you have any questions or concerns, please contact us at <a href="mailto:theyummyjury@gmail.com">theyummyjury@gmail.com</a></p>
+
+    <h2>1. The short version</h2>
+    <p>YummyJury collects only the data needed to run group restaurant decisions. We don't sell your data. We don't share it with advertisers. We don't track you across apps or websites. There are no email and password logins. When you first open the app, it creates an anonymous authentication record on our backend with a random identifier so the app can keep your session state. This identifier doesn't link to who you are in the real world.</p>
+
+    <h2>2. What data we collect</h2>
+    <p>When you use YummyJury, the app collects the following information:</p>
+    <ul>
+      <li><strong>Display name.</strong> When you join a session, you choose a name to show other jurors (your group members). This is whatever you want it to be, and it doesn't have to be your real name.</li>
+      <li><strong>Precise location.</strong> When you create a session, the app uses your device's GPS, or an address you enter manually, to find nearby restaurants. We store the latitude and longitude of the session's search center so the jury can see restaurants near that location. We store this for the host who created the session only; we don't track each juror's location.</li>
+      <li><strong>Coarse location.</strong> We derive the city and state label from your precise location to display alongside the session (for example, "Brooklyn, NY"). This is generated from your precise location and stored as a readable label.</li>
+      <li><strong>Allergens.</strong> If you have food allergies, you can enter them so other jurors in your session see warnings about restaurants that may contain those allergens. This is health-related information and we treat it accordingly.</li>
+      <li><strong>Dietary restrictions.</strong> You can indicate whether you're vegetarian or vegan so the jury can take it into account. This is health-related information.</li>
+      <li><strong>Dietary notes.</strong> You can add a free-text note about other dietary preferences or restrictions. Because this is free text, it can contain health-related information. We treat it as health data regardless of what's in it.</li>
+      <li><strong>Cuisine preferences.</strong> When you join a session, you can pick the cuisines you're in the mood for. These guide what restaurants the jury sees.</li>
+      <li><strong>Votes.</strong> During the voting phase, you allocate conviction points to restaurants. Your individual votes are not shown to other jurors.</li>
+      <li><strong>Avatar selection.</strong> You can customize your juror avatar (face style, hair, accessories). This is purely cosmetic and is generated entirely on your device. No avatar data is sent to any third-party service.</li>
+      <li><strong>Anonymous device identifier.</strong> When you first open the app, your device is assigned a random identifier (a UUID — a long random string of characters and numbers). This identifier lets the app remember which sessions you've joined so you can reconnect if you close the app. It is not your name, email, phone number, advertising ID, or any hardware identifier from your device. It is not linked to any identity outside YummyJury.</li>
+      <li><strong>Connection metadata.</strong> When the app connects to our backend, our authentication provider (Supabase, see Section 5) logs your device's IP address and user-agent string as part of standard authentication session records. This is not used to track you across the internet, build a profile, or for any marketing purpose. It's an automatic backend logging that authentication services typically perform for security and abuse prevention. We do not access or use this data beyond what's required to keep the service running.</li>
+    </ul>
+    <p>We do not collect:</p>
+    <ul>
+      <li>Your name, email, phone number, or any account credentials (there are no sign-ups)</li>
+      <li>Your contacts, photos, microphone, or camera data</li>
+      <li>Your device's advertising identifier (IDFA) or any cross-app tracking identifier</li>
+      <li>Your browsing history or usage of other apps</li>
+      <li>Any payment information (the app is free; there are no in-app purchases at this time)</li>
+      <li>Any custom analytics, crash reporting, or behavioral telemetry — we don't bundle Sentry, Amplitude, Firebase Analytics, Segment, or similar SDKs</li>
+    </ul>
+
+    <h2>3. Why we collect this data</h2>
+    <p>We collect this data for one purpose: to run the group decision feature you're using. Specifically:</p>
+    <ul>
+      <li>Display names let jurors see who's in the session</li>
+      <li>Locations let us show nearby restaurants</li>
+      <li>Allergens and dietary restrictions let the jury see warnings on restaurants that may not be safe or appropriate</li>
+      <li>Cuisine preferences and votes power the decision mechanic</li>
+      <li>Avatar selections and dietary notes personalize the experience</li>
+      <li>The anonymous device identifier lets you reconnect to your session if the app closes</li>
+    </ul>
+    <p>We do not use any of this data for marketing, profiling, advertising, or analytics beyond the app's basic functionality.</p>
+
+    <h2>4. How long we store this data</h2>
+    <p>Session data (your display name, allergens, dietary restrictions, cuisine preferences, votes, and the session's location) is stored only as long as the session exists. Sessions are deleted automatically when they end normally, when they expire (lobbies after roughly two hours, solo sessions after thirty minutes), or when the host ends them manually. Sessions that progress past the lobby stage and are then abandoned without anyone ending them may persist longer; you can request deletion at any time using the contact info below.</p>
+    <p>Your anonymous device identifier persists on your device (in the app's local storage) until you delete the app. If you delete and reinstall the app, you'll get a new identifier and any past session data associated with the old identifier will no longer be reachable from your device.</p>
+    <p>If you contact us to delete your data, we'll honor the request within 30 days.</p>
+
+    <h2>5. Where we store this data</h2>
+    <p>YummyJury stores data using Supabase, a database and authentication service. Supabase processes data on our behalf and is subject to their own privacy practices. You can read Supabase's privacy policy at <a href="https://supabase.com/privacy">https://supabase.com/privacy</a>.</p>
+    <p>The Supabase instance YummyJury uses is hosted in the United States.</p>
+
+    <h2>6. Who we share this data with</h2>
+    <p>YummyJury does not sell your data to anyone. We do not share your data with advertisers, data brokers, or any third party for marketing purposes.</p>
+    <p>We share data only as needed to run the app:</p>
+    <ul>
+      <li><strong>With other jurors in your session.</strong> Your display name, avatar, allergens, dietary restrictions, dietary notes, and cuisine preferences are visible to other people in the same session. Your individual votes are not shared with other jurors.</li>
+      <li><strong>With Google Places API.</strong> When the app fetches restaurant data, it sends your session's location (latitude and longitude) and your cuisine preferences to Google's Places API to retrieve nearby restaurants. If anyone in the session has a vegan dietary preference (or in solo mode, a vegan or vegetarian preference) that word is also included as a search term (for example, "vegan italian restaurants") so Google returns relevant matches. We do not send your name, allergens, or any identifier to Google. Google's use of this data is governed by their own privacy policy at <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>.</li>
+      <li>Restaurant data and photos displayed in the app come from Google Places. We are not responsible for the accuracy of restaurant information, hours, photos, websites, or any other detail provided by third parties.</li>
+      <li><strong>In-app browser.</strong> When you tap "View Menu" on a restaurant card, the app opens that restaurant's website inside an in-app browser. Loading that website is a direct connection between your device and the restaurant's web server (or any service the restaurant uses), and those third parties can see your IP address, user-agent, and any cookies your device sends in the same way they would if you opened the site in Safari. YummyJury does not intercept, read, store, or share any data from that browsing. We do not track users across websites or apps. We do not use the App Tracking Transparency framework because we do not collect any data used to track you.</li>
+      <li><strong>With Supabase, our backend processor</strong> (see Section 5).</li>
+    </ul>
+    <p>That's the full list.</p>
+
+    <h2>7. Allergen and dietary information</h2>
+    <p>YummyJury surfaces allergen and dietary information as warnings, not as guarantees. In group mode, the app does not filter restaurants based on allergens or dietary restrictions. Every juror sees the same restaurant list, with badges flagging concerns. (If any juror is vegan, the app does include "vegan" as one of the cuisine search terms sent to Google, but the results are not filtered, and non-vegan restaurants can still appear in the list.) In solo mode, if you select a vegetarian or vegan preference, the app does filter the list to restaurants tagged accordingly by our data sources; those tags come from Google Places and may be incomplete or out of date. A restaurant card showing "no peanut concerns identified" does not mean the restaurant is safe for people with peanut allergies. It means the app's data sources did not identify peanut content.</p>
+    <p>Always confirm allergen and dietary safety directly with the restaurant before ordering.</p>
+
+    <h2>8. Your rights</h2>
+    <p>Because YummyJury doesn't have user accounts, the simplest way to exercise privacy rights is:</p>
+    <ul>
+      <li><strong>To stop collecting your data:</strong> delete the app from your device. Your device identifier will no longer be associated with your device, and your local data is removed.</li>
+      <li><strong>To delete data already collected:</strong> contact us at the email at the bottom of this page. Tell us your approximate device identifier (or describe the sessions you participated in) and we'll delete the associated server-side data within 30 days.</li>
+      <li><strong>To access your data:</strong> contact us. We'll provide a copy of any data we hold associated with your anonymous identifier within 30 days.</li>
+    </ul>
+    <p>If you're located in a jurisdiction with specific data protection rights (such as the European Union's GDPR or California's CCPA), those rights also apply. Contact us to exercise them.</p>
+
+    <h2>9. Children's privacy</h2>
+    <p>YummyJury is not directed at children under 13. We do not knowingly collect data from children under 13. If you believe a child has provided data through the app, contact us and we'll delete it.</p>
+
+    <h2>10. Changes to this policy</h2>
+    <p>If we update this privacy policy, we'll change the "Last updated" date at the top of this page.</p>
+
+    <h2>11. Contact</h2>
+    <p>Questions, concerns, or requests about your data?</p>
+    <p>Email: <a href="mailto:theyummyjury@gmail.com">theyummyjury@gmail.com</a></p>
+    <p>We'll respond within a reasonable time, usually under a week.</p>
+  </main>
+</body>
+</html>
